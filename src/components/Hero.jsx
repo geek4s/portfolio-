@@ -1,6 +1,7 @@
 function Hero() {
     return (
         <section className="hero">
+            <section id="home" className="hero"></section>
             <div className="container hero-grid">
                 {/*Left: Text */}
                 <div className="hero-text">

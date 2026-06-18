@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import logo from "../assets/logo.png";
 function Navbar() {
   const [active, setActive ] = useState("home");
   useEffect(() => {
@@ -20,15 +21,67 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="nav-inner">
-        <div className="logo">Logo</div>
+        <a href="#home" className="logo">
+          <img src={logo} alt="Logo" />
+          <span className="logo-text"></span>
+      </a>
 
         <ul className="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#ideas">Ideas</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#resume">Resume</a></li>
+          <ul className="nav-links">
+  <li>
+    <a 
+      href="#about" 
+      className={active === "about" ? "active" : ""}
+    >
+      About
+    </a>
+  </li>
+
+  <li>
+    <a 
+      href="#skills" 
+      className={active === "skills" ? "active" : ""}
+    >
+      Skills
+    </a>
+  </li>
+
+  <li>
+    <a 
+      href="#projects" 
+      className={active === "projects" ? "active" : ""}
+    >
+      Projects
+    </a>
+  </li>
+
+  <li>
+    <a 
+      href="#ideas" 
+      className={active === "ideas" ? "active" : ""}
+    >
+      Ideas
+    </a>
+  </li>
+
+  <li>
+    <a 
+      href="#contact" 
+      className={active === "contact" ? "active" : ""}
+    >
+      Contact
+    </a>
+  </li>
+
+  <li>
+    <a 
+      href="#resume" 
+      className={active === "resume" ? "active" : ""}
+    >
+      Resume
+    </a>
+  </li>
+</ul>
         </ul>
       </div>
     </header>

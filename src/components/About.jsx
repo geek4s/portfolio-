@@ -9,7 +9,7 @@ function About() {
                     </h2>
                 </div>
                 <p>
-                Im a Computer Science I’m a Computer Science student who enjoys building systems,
+                I’m a Computer Science student who enjoys building systems,
                 exploring law & technology, and thinking deeply about how things work.
 
                 </p>

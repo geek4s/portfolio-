@@ -7,13 +7,13 @@ function Projects() {
         <div className="projects-grid">
           {/* Project 1 */}
           <div className="project-card">
-            <h3>To-Do App</h3>
-            <p>A to-do list with filters and local storage support.</p>
-            <p className="tech-stack">React, CSS, JavaScript</p>
+            <h3>HireNest Smart startup Recruitement Platform</h3>
+            <p>HireNest is a smart and easy-to-use web platform designed to connect early-stage startups with skilled individuals or students looking for exciting ventures and work experiences.</p>
+            <p className="tech-stack">This full-stack project is built using the MERN stack (MongoDB, Express.js, React.js, Node.js) and demonstrates end-to-end web development across the frontend, backend, and database layers.</p>
 
             <div className="project-links">
               <a
-                href="https://github.com/yourusername/todo-app"
+                href="https://github.com/nehas005/HireNest"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="github-btn"
@@ -25,13 +25,14 @@ function Projects() {
 
           {/* Project 2 */}
           <div className="project-card">
-            <h3>Weather Dashboard</h3>
-            <p>Displays real-time weather data based on location.</p>
-            <p className="tech-stack">JavaScript, API, Tailwind CSS</p>
+            <h3>CPU Scheduling Simulator</h3>
+            <p>This project implements and compares five classic CPU scheduling algorithms using clean, efficient, array-based data structures. It simulates how an operating system schedules processes, logs a full execution timeline, and generates detailed performance statistics.</p>
+            <p className="tech-stack">This project demonstrates how different CPU scheduling algorithms behave under the same workload.
+Using array-based queues and heaps ensures efficiency, clarity, and predictable performance.</p>
 
             <div className="project-links">
               <a
-                href="https://github.com/yourusername/weather-dashboard"
+                href="https://github.com/geek4s/process-scheduler-"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="github-btn"
